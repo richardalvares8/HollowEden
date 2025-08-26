@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hollow Eden — Outpost Strategy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="ui">
+    <div class="hud">
+      <div>Vials: <span id="vials">0</span></div>
+      <div>Biomass: <span id="biomass">0</span></div>
+      <div>Power: <span id="power">0</span>/<span id="powerCap">0</span></div>
+      <div>HQ Lv: <span id="hqLevel">1</span></div>
+      <div>Outposts: <span id="outposts">0</span>/10</div>
+      <button id="saveBtn">Save</button>
+      <button id="loadBtn">Load</button>
+      <button id="resetBtn">Reset</button>
+    </div>
+    <div class="panels">
+      <div class="panel left">
+        <h3>Build</h3>
+        <div id="buildList"></div>
+        <h3>Actions</h3>
+        <button id="upgradeHQBtn">Upgrade HQ</button>
+        <div class="tip">Construction: 10s • Upgrades: instant • Each building has 4 abilities, choose 2.</div>
+      </div>
+      <div class="panel right">
+        <h3>Selected</h3>
+        <div id="selectedInfo">None</div>
+      </div>
+    </div>
+  </div>
+
+  <canvas id="game" width="960" height="600"></canvas>
+
+  <div id="log"></div>
+
+  <script src="main.js"></script>
+</body>
+</html>
